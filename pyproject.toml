@@ -1,0 +1,9 @@
+[project]
+name = "calculadora"
+version = "0.1.0"
+description = "Calculadora em PySide6"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyside6>=6.11.1",
+]

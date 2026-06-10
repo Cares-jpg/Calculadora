@@ -1,0 +1,3 @@
+FONT_SIZE = 'font-size: 40px'
+MINIMUM_HEIGHT = 80
+TEXT_MARGINS = (15, 15, 15, 15)
