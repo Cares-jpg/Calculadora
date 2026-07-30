@@ -50,7 +50,7 @@ Because only whitelisted `ast` node types are ever matched, there is no way to s
 
 ## Installation
 
-This is a desktop GUI application, not a CLI tool, so you run it from source with [`uv`](https://docs.astral.sh/uv/):
+This is a desktop GUI application, so you run it from source with [`uv`](https://docs.astral.sh/uv/):
 
 ```bash
 git clone https://github.com/Cares-jpg/AST-Calculator.git
